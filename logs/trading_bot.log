@@ -1,0 +1,6 @@
+2026-05-19 02:01:40,385 - trading_bot - INFO - Binance Futures Client initialized for Testnet.
+2026-05-19 02:01:40,408 - trading_bot - INFO - Attempting to place MARKET BUY order for BTCUSDT (Qty: 0.001, Price: None)
+2026-05-19 02:01:40,999 - trading_bot - ERROR - Binance API Error: 401 - API-key format invalid.
+2026-05-20 00:02:59,875 - trading_bot - INFO - Binance Futures Client initialized for Testnet.
+2026-05-20 00:02:59,910 - trading_bot - INFO - Attempting to place MARKET BUY order for BTCUSDT (Qty: 0.001, Price: None)
+2026-05-20 00:03:00,521 - trading_bot - ERROR - Binance API Error: 401 - API-key format invalid.
